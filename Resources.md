@@ -1,4 +1,4 @@
-Welcome to the cctv_analysis wiki!
+
 
 # Datasets
 * [Virat Dataset](https://viratdata.org/)
