@@ -8,9 +8,11 @@
 
 # Design
 * [Basic Surveillance system](https://nanonets.com/blog/how-to-automate-surveillance-easily-with-deep-learning/)
+* [Yolo Pedestrian Detector](https://github.com/Zyjacya-In-love/Pedestrian_Detection_YOLOv3_in_INRIA)
 
 # Models
 * [YoloFastest](https://github.com/dog-qiuqiu/Yolo-Fastest) faster yolo implementation on CPU
+* [YoloOpenCV](https://github.com/opencv/opencv/blob/8c25a8eb7b10fb50cda323ee6bec68aa1a9ce43c/samples/dnn/object_detection.py) OpenCV implementation with different backends
 * [MobileNetYolo](https://github.com/fsx950223/mobilenetv2-yolov3)
 * [TinyYolo OpenCV](https://pysource.com/2019/07/08/yolo-real-time-detection-on-cpu/)
 * [CPU Yolo](https://towardsdatascience.com/no-gpu-for-your-production-server-a20616bb04bd)
